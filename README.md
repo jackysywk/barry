@@ -28,6 +28,10 @@ Barry 是一只在 2026 年离开的狗狗。主人想再看到它走路的样�
 
 Barry 的照片 → 图像模型画出的四视图 → [Tripo](https://www.tripo3d.ai) 生成的 3D 模型 → 迁移一只参考狗的动作，并用脚本在 Blender 中修正 → 发布前按固定标准逐项检测。完整方法写在我们的课程期末报告里（香港大学 COMP7607）：*PetFlow — Bring Your Dog Home Again*。PetFlow 的代码本身没有公开。
 
+## 更多关于 Barry
+
+如果你想更了解 Barry，欢迎关注它的 Instagram：[@barryinthewonderland](https://www.instagram.com/barryinthewonderland)。
+
 ## 许可协议
 
 模型和动画以[知识共享 署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)发布：可以使用、修改、分享，包括商业用途，只需署名“Barry — PetFlow 团队，香港大学”。

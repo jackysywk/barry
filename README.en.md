@@ -28,6 +28,10 @@ The 21 animations: idle, look at owner, curious, look left, look right, tail wag
 
 Photographs of Barry → one four-view sheet drawn by an image model → a 3D model from [Tripo](https://www.tripo3d.ai) → the motions of a reference dog, transferred and repaired in Blender by scripts → measured against fixed limits before release. The method is described in our final report for COMP7607 at the University of Hong Kong, *PetFlow — Bring Your Dog Home Again*. The PetFlow code itself is not published.
 
+## More about Barry
+
+If you want to know more about Barry, please follow him on Instagram: [@barryinthewonderland](https://www.instagram.com/barryinthewonderland).
+
 ## Licence
 
 The model and its animations are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use them, change them and share them, including for commercial purposes, as long as you credit "Barry — PetFlow team, the University of Hong Kong".
